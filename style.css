@@ -1,0 +1,161 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "raleway", sans-serif;
+    background: linear-gradient(100deg, orange, pink);
+    padding: 100px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: rgb(252, 199, 199);
+    padding: 60px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: "Raleway", sans-serif;
+    font-size: 26px;
+}
+
+.totals p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+form {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+
+
+}
+
+form input,
+form select,
+form button {
+    padding: 10px;
+    font-size: 16px;
+    margin-right: 10px;
+    border-radius: 8px;
+}
+
+
+form button {
+    background-color: #1b8a35;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 10px 20px;
+
+}
+
+
+
+.filters {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    font-family: "Leckerli One", cursive;
+    
+}
+
+.filters label {
+    font-size: 16px;
+    font-family: "Leckerli one", cursive;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #f8f8f8;
+    margin-bottom: 10px;
+    border-left: 5px solid;
+}
+
+li.income {
+    border-color: #28a745;
+}
+
+li.expense {
+    border-color: #c23745;
+}
+
+li button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+
+}
+.entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.delete {
+  background-color: #e74c3c; /* Red */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit {
+  background-color: #3498db; /* Blue */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete:hover { background-color: #c0392b; }
+.edit:hover { background-color: #2980b9; }
+
+
+
+@media (max-width: 768px) {
+    form {
+        flex-direction: column;
+    }
+
+    form input,
+    form select,
+    form button {
+        margin-bottom: 10px;
+    }
+
+    .filters {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .filters label {
+        margin-bottom: 10px;
+    }
+}
